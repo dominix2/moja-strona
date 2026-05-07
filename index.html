@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My Google</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 120px;
+    }
+
+    h1 {
+      font-size: 50px;
+    }
+
+    input {
+      width: 400px;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 20px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: #4285F4;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h1>My Search</h1>
+
+<input id="q" placeholder="Wpisz zapytanie...">
+<br>
+<button onclick="search()">Szukaj</button>
+
+<script>
+function search() {
+  let query = document.getElementById("q").value;
+  window.location.href = "https://www.google.com/search?q=" + encodeURIComponent(query);
+}
+</script>
+
+</body>
+</html>
